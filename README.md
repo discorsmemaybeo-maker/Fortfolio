@@ -5,6 +5,8 @@ Trang web **Portfolio CV cá nhân** được xây dựng bằng **HTML5** và *
 
 ---
 
+...
+
 ## 👨‍🎓 Thông tin sinh viên
 
 - **Họ và tên:** Ngô Văn Hoàng Hải
